@@ -1,4 +1,7 @@
-Welcome to the Mirador 2 wiki! The wiki pages have been ported over from https://github.com/ProjectMirador/mirador/wiki
+⚠️ Mirador 2 is no longer actively maintained. [ProjectMirador/mirador](https://github.com/projectmirador/mirador) will no longer accept pull requests or support requests for Mirador 2. This wiki and the [last Mirador 2 release](https://github.com/projectmirador/mirador#:~:text=2.x%20release%3A-,v.2.7.0,-Mirador) are provided for legacy documentation.
+
+
+***
 
 
 Welcome to the mirador wiki! Here you'll find any documentation you need to get up and running with Mirador. If you are a developer, you'll also find important resources for contributing to this exciting community project. If you have a specific question or request for documentation that doesn't seem to be covered here, please file an [issue](https://github.com/IIIF/mirador/issues?state=open) and some of our maintainers will answer it or integrate it into the documentation.
