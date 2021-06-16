@@ -1,4 +1,4 @@
-⚠️ Mirador 2 is no longer actively maintained. [ProjectMirador/mirador](https://github.com/projectmirador/mirador) will no longer accept pull requests or support requests for Mirador 2. This wiki and the [last Mirador 2 release](https://github.com/projectmirador/mirador#:~:text=2.x%20release%3A-,v.2.7.0,-Mirador) are provided for legacy documentation.
+⚠️ Mirador 2 is no longer actively maintained. [ProjectMirador/mirador](https://github.com/projectmirador/mirador) will no longer accept pull requests or support requests for Mirador 2. This wiki and the [last Mirador 2 release](https://github.com/projectmirador/mirador/tree/v2.7.0) are provided for legacy documentation.
 
 
 ***
